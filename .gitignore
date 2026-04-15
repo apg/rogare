@@ -1,0 +1,19 @@
+# Binaries
+rog
+*.exe
+*.test
+*.out
+examples/poker/poker
+
+# Observation data
+.observe/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
